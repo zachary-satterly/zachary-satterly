@@ -4,7 +4,7 @@ I’m a security engineer and software builder. I’m interested in AI agent sec
 
 ## Security and open source
 
-I contribute to the [OWASP AI Security Verification Standard](https://github.com/OWASP/AISVS/pull/1164) and [OWASP AI Exchange](https://owaspai.org/contribute/). I’m also listed among the reviewers and contributors to the [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10/assets/publications/ast10-top10-whitepaper-2.pdf#page=61).
+I contribute to the [OWASP AI Security Verification Standard](https://github.com/OWASP/AISVS/pull/1164) and [OWASP AI Exchange](https://owaspai.org/contribute/). I’m credited as a key contributor to the [OWASP Agentic AI Vulnerability Scoring System (AIVSS) v1.0](https://aivss.owasp.org/assets/OWASP-AIVSS-v1.0.pdf#page=14). I’m also listed among the reviewers and contributors to the [OWASP Agentic Skills Top 10](https://owasp.org/www-project-agentic-skills-top-10/assets/publications/ast10-top10-whitepaper-2.pdf#page=61).
 
 [Security research, public advisories and talks](https://satterly.dev/security)
 
